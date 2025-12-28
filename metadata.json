@@ -1,0 +1,7 @@
+{
+  "name": "IronFlow - Votre Coach Musculation Elite",
+  "description": "Une plateforme de musculation minimaliste et performante proposant des programmes d'entraînement, des calculateurs de nutrition et un coach IA personnalisé alimenté par Gemini.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
